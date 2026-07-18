@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<sitemesh>
+
+<!-- sai  __ nếu dùng đường dẫn tuyệt đối bị sitemesh cấu hình 2 lần
+			__ dùng liên kết tương đối thì sitemesh tự cấu hình có sẵn -->
+
+<!--    <mapping
+        path="/*"
+        decorator="/WEB-INF/decorators/main.jsp"/> -->
+        
+     <mapping
+        path="/*"
+        decorator="main.jsp"/>
+        
+     <mapping
+        path="/HelloServlet_sitemesh001"
+        decorator="main001.jsp"/>
+
+</sitemesh> 
