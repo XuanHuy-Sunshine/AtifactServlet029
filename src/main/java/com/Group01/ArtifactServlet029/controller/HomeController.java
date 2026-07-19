@@ -15,6 +15,10 @@ import com.Group01.ArtifactServlet029.service.UsersService;
 @Controller
 public class HomeController {
 	
+	
+	// check thư hợp nhất github vào project củ
+	// check git push 2
+	
 	// phải autowired or khai báo contrustor
 	@Autowired
 	UsersService UsersService;
